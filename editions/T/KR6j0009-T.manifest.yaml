@@ -1,0 +1,144 @@
+canonical_identifier: bkk:krp/KR6j0009/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0009/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大毘盧舍那成佛神變加持經蓮華胎藏悲生曼荼羅廣大成就儀軌
+  identifiers:
+    krp: KR6j0009
+    cbeta: T18n0852b
+    cbeta_old_id: T18n0852b
+    authorityid: CA0000643b
+    json_key: T0852b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0852b.xml
+    old_id: T18n0852b
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0009_000-T.yaml, hash: 'sha256:af30294ff87a5da8afadf6c48f5918ba3a5653ab06d82c21e8ea5cc72ac7a8d6'}
+  - {seq: 1, filename: KR6j0009_001-T.yaml, hash: 'sha256:683f726379c6acb1584056d36d52f639777206abd4c3e459c77ec9db1fe3c1f8'}
+  - {seq: 2, filename: KR6j0009_002-T.yaml, hash: 'sha256:2fd02c36d951b979b431b4bd0c0ea8745863910c4a493311e37613e5a7c38b58'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0009_000-T.markers.yaml, hash: 'sha256:08e954962cbe700a4da47502451bdd55734821d504986806c45c438f8fc4e5d3'}
+  - {seq: 1, role: markers, filename: assets/KR6j0009_001-T.markers.yaml, hash: 'sha256:073db14c55d5fabb02cd1673dc1bdb0c444eef373d843e54bd6af3d25a94129b'}
+  - {seq: 2, role: markers, filename: assets/KR6j0009_002-T.markers.yaml, hash: 'sha256:c67aadcc6c545f25a130bc030a952f8f1ad2cdca8f5610ac504ab07a9f66bffa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7718
+  label: '大毘盧舍那成佛神變加持經蓮
+
+    華胎藏悲生曼荼羅廣大成就儀
+
+    軌卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 1 供養方便會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-2
+    span:
+    - body
+    - 1956
+    - 1956
+  label: 2 菩提幢密印標幟祕密漫荼羅法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-3
+    span:
+    - body
+    - 4882
+    - 4882
+  label: 6 第六會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-4
+    span:
+    - body
+    - 5493
+    - 5493
+  label: 2 第二會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-5
+    span:
+    - body
+    - 5811
+    - 5811
+  label: 3 第三會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-6
+    span:
+    - body
+    - 6580
+    - 6580
+  label: 8 第八會
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0009_T_001-mulu-7
+    span:
+    - body
+    - 7185
+    - 7185
+  label: 9 第九會
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0009_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8464
+  label: 大毘盧遮那成佛神變經卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0009_T_002-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 10 第十會
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0009_T_002-mulu-2
+    span:
+    - body
+    - 359
+    - 359
+  label: 11 第十一會
+  type: mulu
+  level: 1
+hash: sha256:d927114b8bb7c6c28e959488d921f7a1edd2faae338a0171f1958957e0e251bb
